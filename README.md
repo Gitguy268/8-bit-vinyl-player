@@ -208,3 +208,12 @@ Code: [MIT](LICENSE).
 - "NES", "Game Boy" and "C64" name the colour palettes. This project is not affiliated with or endorsed by Nintendo or the owners of the Commodore brand.
 - The [Code of Conduct](CODE_OF_CONDUCT.md) is the [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The deck model, audio engine and tag parsers come from the Realistic Vinyl Player, and its layout from the original [Vinyl-Player](https://github.com/Gitguy268/Vinyl-Player), both by the same author.
+
+## Offline tag repair
+
+New local imports use the compact [Tag-rep-0.2B](https://github.com/Gitguy268/Tag-rep-0.2B) model.
+Before importing, press **Alt+Shift+M** (Option+Shift+M on Mac) and choose
+[tag-rep.tr4](https://huggingface.co/Lucasgitguy-co/Tag-rep-0.2B/resolve/main/tag-rep.tr4)
+to use the full model for this tab. The player reads the file locally. It never writes
+to the source audio. Existing cached entries are unchanged. Ambiguous text can be
+misread. Tag-rep code and weights are covered by [Apache 2.0](LICENSE-Tag-rep.txt).
